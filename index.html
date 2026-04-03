@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UK Marathons 🔴 Live Streaming TV Channel HD</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Roboto', sans-serif; background-color: #0f0f0f; color: #fff; margin: 0; padding: 0; overflow-x: hidden; }
+        .container { max-width: 900px; margin: auto; padding: 10px; text-align: center; }
+        
+        /* Ad Section */
+        .ad-container { margin: 15px 0; background: #1a1a1a; padding: 5px; border-radius: 5px; overflow: hidden; }
+
+        /* Video Player UI */
+        .player-wrapper { position: relative; width: 100%; max-width: 800px; margin: 20px auto; border: 2px solid #333; border-radius: 8px; overflow: hidden; background: #000; box-shadow: 0 0 20px rgba(255,0,0,0.3); }
+        .main-image-slider { position: relative; width: 100%; height: 400px; }
+        .slide-img { width: 100%; height: 100%; object-fit: cover; position: absolute; top:0; left:0; display: none; }
+        .slide-img.active { display: block; animation: fade 1s ease-in-out; }
+        
+        @keyframes fade { from { opacity: 0.5; } to { opacity: 1; } }
+
+        /* Labels on Player */
+        .live-label { position: absolute; top: 15px; left: 15px; background: red; color: #fff; padding: 5px 12px; font-weight: bold; border-radius: 3px; animation: blink 1s infinite; z-index: 10; }
+        .hd-label { position: absolute; top: 15px; right: 15px; background: rgba(0,0,0,0.7); color: #fff; padding: 5px 12px; border: 1px solid #fff; border-radius: 3px; font-weight: bold; z-index: 10; }
+        
+        .play-overlay { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 80px; color: rgba(255,255,255,0.8); cursor: pointer; transition: 0.3s; z-index: 15; }
+        .play-overlay:hover { color: #ff0000; transform: translate(-50%, -50%) scale(1.1); }
+
+        /* Player Controls */
+        .controls { position: absolute; bottom: 0; width: 100%; background: rgba(0,0,0,0.7); display: flex; align-items: center; padding: 10px; box-sizing: border-box; font-size: 14px; gap: 15px; z-index: 10; }
+        .progress-bar { flex-grow: 1; height: 5px; background: #555; position: relative; border-radius: 5px; }
+        .progress-fill { width: 45%; height: 100%; background: red; border-radius: 5px; }
+
+        /* Buttons */
+        .btn-container { display: flex; justify-content: center; gap: 15px; margin: 25px 0; flex-wrap: wrap; }
+        .btn { padding: 15px 30px; font-size: 18px; font-weight: bold; text-decoration: none; color: white; border-radius: 50px; text-transform: uppercase; animation: pulse 1.5s infinite; border: none; cursor: pointer; }
+        .btn-live { background: linear-gradient(90deg, #ff0000, #990000); box-shadow: 0 0 15px #ff0000; }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Event List */
+        .event-list { background: #1a1a1a; padding: 20px; border-radius: 10px; text-align: left; margin-bottom: 20px; }
+        .event-item { border-bottom: 1px solid #333; padding: 10px 0; display: flex; justify-content: space-between; align-items: center; }
+        .event-item:last-child { border: none; }
+        .event-date { color: #ff4444; font-weight: bold; min-width: 100px; }
+
+        /* Icons Section */
+        .devices { margin: 30px 0; color: #aaa; font-size: 14px; }
+        .devices i { font-size: 24px; margin: 10px; color: #fff; }
+
+        /* Fake Notifications */
+        #notification-box { position: fixed; bottom: 20px; left: 20px; background: #fff; color: #000; padding: 10px 15px; border-radius: 8px; display: none; align-items: center; gap: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.5); z-index: 100; animation: slideIn 0.5s ease-out; }
+        @keyframes slideIn { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+
+        /* Fake Comments */
+        .comment-section { background: #1a1a1a; padding: 20px; border-radius: 10px; text-align: left; margin-top: 30px; }
+        .comment { display: flex; gap: 10px; margin-bottom: 15px; border-bottom: 1px solid #333; padding-bottom: 10px; }
+        .comment img { width: 40px; height: 40px; border-radius: 50%; background: #444; }
+        .comment-name { font-weight: bold; color: #3b5998; font-size: 14px; }
+        .comment-text { font-size: 13px; color: #ddd; }
+
+        /* Footer */
+        .footer-btn { display: block; width: 100%; max-width: 400px; margin: 20px auto; background: #28a745; padding: 20px; color: #fff; font-weight: bold; border-radius: 5px; text-decoration: none; font-size: 20px; }
+
+        @keyframes blink { 0% {opacity: 1;} 50% {opacity: 0.3;} 100% {opacity: 1;} }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Ad Unit Top -->
+    <div class="ad-container">
+        <script>
+          atOptions = { 'key' : '7b5955b279358b0cae181236f00ca05c', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} };
+        </script>
+        <script src="https://www.highperformanceformat.com/7b5955b279358b0cae181236f00ca05c/invoke.js"></script>
+    </div>
+
+    <h1>UK Marathons 🔴 Live Streaming TV HD</h1>
+    <p><i class="fas fa-calendar-alt"></i> Today: April 3, 2026 | Brandon, Suffolk</p>
+
+    <!-- Player Box -->
+    <div class="player-wrapper" onclick="startRedirect()">
+        <div class="live-label">🔴 LIVE</div>
+        <div class="hd-label">HD 4K</div>
+        
+        <div class="main-image-slider" id="slider">
+            <img src="https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?auto=format&fit=crop&w=800&q=80" class="slide-img active">
+            <img src="https://images.unsplash.com/photo-1452621933871-dd6d0ee145ad?auto=format&fit=crop&w=800&q=80" class="slide-img">
+            <img src="https://images.unsplash.com/photo-1532444458054-01a7dd3e9fca?auto=format&fit=crop&w=800&q=80" class="slide-img">
+        </div>
+
+        <div class="play-overlay">
+            <i class="fab fa-youtube"></i>
+        </div>
+
+        <div class="controls">
+            <i class="fas fa-play"></i>
+            <span>00:45:12</span>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <i class="fas fa-volume-up"></i>
+            <span style="border: 1px solid #fff; padding: 2px 5px; font-size: 10px;">HD</span>
+            <i class="fas fa-expand"></i>
+        </div>
+    </div>
+
+    <div id="timer-display" style="color: yellow; font-weight: bold; display: none;">Connecting to secure server... <span id="seconds">1</span>s</div>
+
+    <!-- Main CTA Buttons -->
+    <div class="btn-container">
+        <a href="javascript:void(0)" onclick="startRedirect()" class="btn btn-live">GO LIVE</a>
+        <a href="javascript:void(0)" onclick="startRedirect()" class="btn btn-live">WATCH LIVE NOW</a>
+    </div>
+
+    <!-- Event List (Auto-expiry logic) -->
+    <div class="event-list" id="event-container">
+        <h3>Upcoming UK Marathons</h3>
+        <!-- Events will be filtered by JS -->
+    </div>
+
+    <!-- Telegram Link -->
+    <div style="margin: 20px 0;">
+        <a href="https://t.me/+14O_azoxb-U4MDVl" target="_blank" style="color: #0088cc; text-decoration: none; font-weight: bold;">
+            <i class="fab fa-telegram"></i> Join our Telegram for All Sports Links
+        </a>
+    </div>
+
+    <div class="devices">
+        Live Stream Online, TV Coverage, Replays. Optimized for:<br>
+        <i class="fas fa-laptop"></i> <i class="fab fa-apple"></i> <i class="fas fa-tablet-alt"></i> <i class="fas fa-mobile-alt"></i> <i class="fab fa-android"></i> <i class="fab fa-playstation"></i> <i class="fab fa-xbox"></i> <i class="fas fa-tv"></i><br>
+        PC, Mac, iPad, iPhone, Android, PS4, Xbox One, and Smart TVs.
+    </div>
+
+    <a href="javascript:void(0)" onclick="startRedirect()" class="footer-btn">CREATE A FREE ACCOUNT</a>
+
+    <!-- Ad Unit Bottom -->
+    <div class="ad-container">
+        <script src="https://www.highperformanceformat.com/7b5955b279358b0cae181236f00ca05c/invoke.js"></script>
+    </div>
+
+    <!-- Fake Comments -->
+    <div class="comment-section">
+        <h4>Recent Activity</h4>
+        <div id="dynamic-comments"></div>
+    </div>
+</div>
+
+<!-- Notification Box -->
+<div id="notification-box">
+    <img src="https://i.pravatar.cc/40" id="notif-img">
+    <div>
+        <strong id="notif-user">John Doe</strong> <span id="notif-text">just started watching live!</span>
+    </div>
+</div>
+
+<script>
+    const directLink = "https://cjewz.com/af?o=2f1ced7d1f1d66d1ae7f38ce560a038d:53600e0b17af826cca8f3ac1bc132ce4&v=marathon";
+
+    // 1. Image Slider
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide-img');
+    setInterval(() => {
+        slides[currentSlide].classList.remove('active');
+        currentSlide = (currentSlide + 1) % slides.length;
+        slides[currentSlide].classList.add('active');
+    }, 3000);
+
+    // 2. Redirect with 1-second delay
+    function startRedirect() {
+        document.getElementById('timer-display').style.display = 'block';
+        setTimeout(() => {
+            window.location.href = directLink;
+        }, 1000);
+    }
+
+    // 3. Dynamic Event Filter (Removes past events)
+    const events = [
+        { date: '2026-04-03', name: 'Easter Challenge Marathon', city: 'Brandon, Suffolk' },
+        { date: '2026-04-03', name: 'Good Friday Marathon', city: 'Milton Keynes' },
+        { date: '2026-04-04', name: 'Easter Saturday Marathon', city: 'Milton Keynes' },
+        { date: '2026-04-11', name: 'Chilterns Trail Marathon', city: 'Tring' },
+        { date: '2026-04-12', name: 'Boston Marathon', city: 'Lincolnshire' },
+        { date: '2026-04-12', name: 'Brighton Marathon', city: 'Brighton' },
+        { date: '2026-04-12', name: 'Haughley Festival', city: 'Stowmarket' },
+        { date: '2026-04-19', name: 'Manchester Marathon', city: 'Lancashire' },
+        { date: '2026-04-26', name: 'TCS London Marathon', city: 'London' },
+        { date: '2026-04-26', name: 'Shakespeare Marathon', city: 'Stratford' }
+    ];
+
+    function renderEvents() {
+        const container = document.getElementById('event-container');
+        const today = new Date('2026-04-03'); // Mocking today as April 3, 2026
+        
+        const filtered = events.filter(e => new Date(e.date) >= today);
+        
+        container.innerHTML = '<h3>Upcoming Marathons</h3>';
+        filtered.forEach(e => {
+            container.innerHTML += `
+                <div class="event-item">
+                    <div>
+                        <strong>${e.name}</strong><br>
+                        <small style="color:#888">${e.city}</small>
+                    </div>
+                    <div class="event-date">${e.date.split('-')[2]} Apr</div>
+                </div>
+            `;
+        });
+    }
+    renderEvents();
+
+    // 4. Fake Notifications & Comments
+    const names = ["James", "Emma", "Robert", "Sophia", "Michael", "Linda", "William", "David", "Richard", "Joseph"];
+    const msgs = ["Streaming quality is amazing!", "Greeting from USA! Thanks for the link.", "Finally found a working stream.", "Go London Marathon!", "The HD quality is 4K as promised.", "Waiting for the start..."];
+
+    function showNotification() {
+        const box = document.getElementById('notification-box');
+        document.getElementById('notif-user').innerText = names[Math.floor(Math.random() * names.length)];
+        document.getElementById('notif-img').src = `https://i.pravatar.cc/40?u=${Math.random()}`;
+        box.style.display = 'flex';
+        setTimeout(() => { box.style.display = 'none'; }, 4000);
+    }
+    setInterval(showNotification, 8000);
+
+    // Initial Fake Comments
+    const commentBox = document.getElementById('dynamic-comments');
+    for(let i=0; i<5; i++) {
+        commentBox.innerHTML += `
+            <div class="comment">
+                <img src="https://i.pravatar.cc/40?u=${i}">
+                <div>
+                    <div class="comment-name">${names[i]}</div>
+                    <div class="comment-text">${msgs[i % msgs.length]}</div>
+                </div>
+            </div>
+        `;
+    }
+</script>
+
+<!-- Histats Tracking -->
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,4879532,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+
+</body>
+</html>
